@@ -4,7 +4,7 @@
 
 **Academic Team Project · UI/UX · Frontend Web Development**
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-toel.my.id-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://toel.my.id)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://online-test-toefl-dpw.vercel.app)
 ![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Responsive](https://img.shields.io/badge/Responsive-Web_Design-0EA5E9?style=flat-square)
 ![PWA](https://img.shields.io/badge/PWA-Ready-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
@@ -118,7 +118,7 @@ Dokumentasi tambahan tersedia di `SEO-SETUP.md`.
 
 ## Live Website
 
-**https://toel.my.id**
+**https://online-test-toefl-dpw.vercel.app**
 
 ## Konteks Akademik
 
